@@ -5549,3 +5549,4 @@ Now Claude can answer questions about writing MCP servers and how they work
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
  </picture>
 </a>
+| [PayrollTCO MCP](https://github.com/usoftglobal/payrolltco-mcp) | 2026-2027 US employer payroll tax, 51-state SUTA, PFML & provider TCO | JavaScript |
